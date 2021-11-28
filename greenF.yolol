@@ -1,0 +1,20 @@
+if:K<0then:X=0:K=0end n="GreenF " goto5+:K*40 // strtp,tst,chkpt
+:1=n+:green+"\n" // bg process
+
+
+if:I==7then:X=1goto6+:K*40endgoto2 // run bg, handle kill, test, fg
+:green=1-:green g=:green :1=n+g+"\n" :status=g // fg process
+
+
+
+
+goto12+:K*40 // BG-cp (10L)
+
+
+
+goto2+:K*40 // FG-cp (10L)
+
+
+
+
+:X=0 :green=0 :status=0 // kill handler
