@@ -1,0 +1,20 @@
+i=10 e=""
+x=1/((:K<0)*(:P==1)*(:O<1)) :4=n n="Mining" // bg on L2.5.............
+:C0=0 :LMax=mx :LMin=mxI :TMax=tmx // bg..............................
+z=2 if:I==i then:O=1 z=:K*40+5 endgoto z // fg?.......................
+Mx=50 mxI=mx*-1 mn=mx/4 mnI=mn*-1 tmx=100 tmn=10 // ..................
+:C0=1 if:Ethengoto7end :LMax=mn :LMin=mnI :TMax=tmn goto5+:K*40
+:E=0 :L0=1-:L0 goto6+:K*40
+//^turtles, turns collector on, and lets :ENTR change the laser
+
+
+
+
+
+
+
+
+
+
+
+:4=n :O=0 goto2+:K*40// kill handler

@@ -1,0 +1,20 @@
+i=8 c=1 e="" A="[Simple]" B="[Dynamic]" s+=6*(s==0)
+x=1/((:K<0)*(:P==1)*(:O<1)) :2=n n="PWR" // bg on L2.5................
+goto s // bg..........................................................
+z=2 if:I==i then:O=1 z=:K*40+5 endgoto z // fg?.......................
+:M=n :1=A :2=B :3=e :4=e :5=e :6=e :P-=:P>c goto:P*7-2+:E*:L+:K*40
+:E=0 :O=0 m="PWR S" s=12 goto s // simple bat
+:E=0 :O=0 m="PWR D" s=13 goto s // ice ice baby
+
+
+
+goto5
+:GURL=100-:StoredBatteryPower/100 n=m goto4
+n=m goto4 // not here yet...
+
+
+
+
+
+
+:3=n :O=0 goto2+:K*40 // kill handler

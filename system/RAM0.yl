@@ -1,0 +1,20 @@
+on=on-"" y=on :1=a-y :2=b-y :3=c-y :4=d-y :5=e-y :6=f-y z=:P :P+=y>""           // DENSITY: 10×6L/chip
+  a=:1 b=:2 c=:3 d=:4 e=:5 f=:6 y=:P%10+:P>9 goto2*y-z!=:P //1                  // SPEED:   RRW
+y=on :1=aa-y :2=ab-y :3=ac-y :4=ad-y :5=ae-y :6=af-y  z=:P :P+=y>""
+ aa=:1 ab=:2 ac=:3 ad=:4 ae=:5 af=:6 y=:P%10+:P>9 goto2*y-z!=:P
+y=on :1=ag-y :2=ah-y :3=ai-y :4=aj-y :5=ak-y :6=al-y  z=:P :P+=y>""
+ ag=:1 ah=:2 ai=:3 aj=:4 ak=:5 al=:6 y=:P%10+:P>9 goto2*y-z!=:P
+y=on :1=am-y :2=an-y :3=ao-y :4=ap-y :5=aq-y :6=ar-y  z=:P :P+=y>""
+ am=:1 an=:2 ao=:3 ap=:4 aq=:5 ar=:6 y=:P%10+:P>9 goto2*y-z!=:P
+y=on :1=as-y :2=at-y :3=au-y :4=av-y :5=aw-y :6=ax-y  z=:P :P+=y>""
+ as=:1 at=:2 au=:3 av=:4 aw=:5 ax=:6 y=:P%10+:P>9 goto2*y-z!=:P
+y=on :1=ba-y :2=bb-y :3=bc-y :4=bd-y :5=be-y :6=bf-y  z=:P :P+=y>""
+ ba=:1 bb=:2 bc=:3 bd=:4 be=:5 bf=:6 y=:P%10+:P>9 goto2*y-z!=:P
+y=on :1=bg-y :2=bh-y :3=bi-y :4=bj-y :5=bk-y :6=bl-y z=:P :P+=y>""
+ bg=:1 bh=:2 bi=:3 bj=:4 bk=:5 bl=:6 y=:P%10+:P>9 goto2*y-z!=:P
+y=on :1=m-y :2=n-y :3=o-y :4=p-y :5=q-y :6=r-y        z=:P :P+=y>""
+   m=:1 n=:2 o=:3 p=:4 q=:5 r=:6     y=:P%10+:P>9 goto2*y-z!=:P
+on=on-"" y=on :1=s-y :2=t-y :3=u-y :4=v-y :5=w-y :6=x-y z=:P :P+=y>""
+   s=:1 t=:2 u=:3 v=:4 w=:5 x=:6     y=:P%10+:P>9 goto2*y-z!=:P //2 // RAM version 0, initializes lines as ""
+y=on on="" :1=g-y :2=h-y :3=i-y :4=j-y :5=k-y :6=l-y z=:P :P+=y>""  // 3
+   g=:1 h=:2 i=:3 j=:4 k=:5 l=:6 y=:P%10+:P>9 goto2*y-z!=:P         // init / boot might be better elsewhere

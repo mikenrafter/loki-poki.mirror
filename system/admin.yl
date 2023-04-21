@@ -1,0 +1,20 @@
+:O=0 :K=-1 x=1-:ESC :P*=x :ESC*=x z=11 :M="LOKI-OS" // ...............
+p=:P l=:L if:Ethen:I=p*6+l :E=0 :K=0 elsegoto2-:ESCend // ............
+x=:O!=o o=:O goto3+(:ESC or x*(:O!=0)) // esc/startup.................
+if:ESC+:O<1 then:K=1 :ESC=0 else:K=0 goto4end // .....................
+ifz--<1+:O<1then:K=0 y=:I :I=1 goto10endgoto5 // wait<11 goto10.......
+
+
+
+// check if lock was released, if not, freeze the process
+:P=p :L=l :M="LOKI-OS" if:O!=0 then :M="froze"+y endgoto1
+
+
+
+
+
+
+
+// this chip handles unresponsiveness in programs, theoretically freezing them,
+// the ENTER & ESC buttons when in the main menu, and iirc (adhoc comments)
+// some system menu (page 0) functions too

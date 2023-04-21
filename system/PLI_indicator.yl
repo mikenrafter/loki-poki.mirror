@@ -1,0 +1,20 @@
+s=":" :PLI:MIN=1 :PLI:MAX=9
+p=:P l=:L i=:I :P:L:I=p+s+l+s+i
+goto3+(p!=:P)+(l!=:L)*2+(i!=:I)*3
+:P:L:I=:P :PLI:MIN=1 :PLI:MAX=3 goto2
+:P:L:I=:L :PLI:MIN=1 :PLI:MAX=6 goto2
+:P:L:I=:I  :PLI:MIN=1 :PLI:MAX=10 goto2
+goto2
+goto2
+goto2
+goto2
+goto2
+x=:P-p+:L-l+:I-i :P:L:I=x
+goto3+(p!=:P)+(l!=:L)*2+(i!=:I)*3
+
+
+
+
+
+
+

@@ -1,0 +1,20 @@
+i=7 o=" Ore" c=" Crystal" m="Scanner " x=1/(n==0) n=m
+x=1/((:K<0)*(:P==1)*(:O<1)) :1=n // bg on L2.5............
+z=2 if:I==i then:O=1 z=:K*40+4 endgoto z // fg?.......................
+:SRESET=0 :SPOWER=1 :SRUN=1 k=0
+s=:SNUM :SELM=s :MINERALS=s n=M+s goto6-:SRUN-(:SMAT=="")+:K*40 // ...
+s=:SELM-->0 :MINERALS+="\n"+:SMAT-o-c k+=:SVOL goto7-s+:K*40 // ......
+s=:SNUM<1 x=1-s :O-=x :SRESET*=x :SPOWER*=x
+:MINERALS+="\nKV:"+k goto4
+// scanner script by /dev/ice
+
+
+
+
+
+
+
+
+
+
+:SRESET=1 :SPOWER=0 :SRUN=0 k=0 :1=n :O=0 goto2+:K*40 // kill handler

@@ -31,17 +31,17 @@ Planned:
 
 - Variable scoping. - To prevent name-collisions, and keep the OS secure in the
   event of social-engineering or malware - which, at a later date, may be
-  transmittable via RF.
+  transmittable remotely, in-game.
   This' a needed feature for multi-user privilege management.
 - Multi-user privilege management (may useful for stations operated by companies
   at a later date)
 - Process freezing. - For OS security, stability and retaining intended
-  behavior.
+  behavior + stability.
 
 ## How does it work?
 
 LOKI uses process management techniques to ensure that your system is always
-running *down-time is death-time in space travel*.
+running *deepSpace.downTime == deathTime*.
 
 ### Process Management
 
@@ -58,7 +58,7 @@ of being frozen by the OS.
 LOKI uses:
 
 - a kill signal - for ending foreground processes
-- a foreground lockfile - to ensure that only one program is in the foreground
+- a foreground lock - to ensure that only one program is in the foreground
 - a test signal - ensuring that the program is responsive, to keep the UI
   running smoothly.
 
@@ -77,7 +77,7 @@ as:
 2. Unbolt the safety hatch located on the back of your OEM-LOKI box
 
 3. Slide that chip into an empty slot. (a program may utilize multiple chips, or
-   specialized hardware, make sure you know and trust what you're installing)
+   specialized hardware, make sure you trust what you're installing)
 
 4. Navigate to page 0 (system-programs) on the primary screen. Select
    `SetProgs`, and wait for your normal system UI to return.  
@@ -96,9 +96,12 @@ the process above.
 
 ## How do I make a program for this OS?
 
-You can't! Yet...
+Reference the example program listed in this repo [greenFlash](./programs/examples/greenLight.yl).
 
-But: There's an example program listed in this repo [greenFlash](./greenF.yolol).
+And copy everything in the template located here
+[template](./programs/examples/template.yl)
+
+Read the comments, and enjoy!
 
 API documentation regarding compatibility with LOKI-OS will come at a later
 date, once the planned features are implemented.
@@ -127,30 +130,6 @@ Or none of that! If your program runs in the background, and merely needs to be
 toggled, you don't have to worry! The effort to transition to LOKI-OS will be
 100% pain-free.
 
-## Purchasing
-
-The code is closed source. For the time being. This will change, once we hit
-`30` purchase points. An individual purchasing this program will count as 1
-point. A company purchasing this tech will count as 5 points.
-
-We're unsure how long this will take.
-
 ### Licensing
 
-Shareware once purchased. You will not receive feature, hardware, nor
-security updates once purchased. You may purchase an update, for 60% the price,
-this will add 2 purchase points to our open-sourcing of this OS.
-
-### Price
-
-For individuals:
-50,000 credits (a ship worth this much is also acceptable)
-
-For companies:
-100,000 credits as the base cost. Message `PeaPea` or `BrokenSeal` on the
-live-universe for bargaining.
-
-### Payment
-
-Pay the balance to `PeaPea` or `BrokenSeal` on the live-universe, after
-contacting us there.
+MIT License. We believe in progress!

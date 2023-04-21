@@ -1,0 +1,20 @@
+:L=1 :O=0 :K=0 :I=1 :ZZ=5 n="\n\n\n" m="   BOOTING\n     " //.........
+:M=m d="." t="..."  // it's a weird process, I know...................
+x=m :M=n+m+n :K=0 m-=d x=1/:P/(x==m) m+=t goto3 //....................
+:P*=:P<20 if :P<10 then :P=1 :M="LOKI-OS" :K=-1 z=2 end goto3+z //
+:L+=:D-:U :U=0 :D=0 g=:L>6 l=:L<1 :P+=g-l :P*=:P>0 :L-=(g-l)*6 goto:ZZ
+:M="SYS-MENU" :YY=7 // ZZ= main line handler, YY= sys-menu lock
+:L+=:D-:U :U=0 :D=0 g=:L>6 l=:L<1 :P+=g-l :P*=:P>0 :L-=(g-l)*6 goto:YY
+// :L up or down
+// reset up/down buttons
+// remember if :L>6 and :L<1
+// :P up or down based on :L, domain: (0,∞)
+// :L=1-6, adjust by 6 - making :L outside range causes jumps
+
+
+
+
+
+
+
+

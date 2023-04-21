@@ -1,0 +1,20 @@
+z="" :1=a :2=b :3=c :4=d :5=e :6=f   z=:P                                       // DENSITY: 10×6L/chip
+   a=:1 b=:2 c=:3 d=:4 e=:5 f=:6     y=:P%10+(:P>9) goto y*2-(z!=:P)            // SPEED:   RRW
+:1=g :2=h :3=i :4=j :5=k :6=l        z=:P
+   g=:1 h=:2 i=:3 j=:4 k=:5 l=:6     y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=m :2=n :3=o :4=p :5=q :6=r        z=:P
+   m=:1 n=:2 o=:3 p=:4 q=:5 r=:6     y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=s :2=t :3=u :4=v :5=w :6=x        z=:P
+   s=:1 t=:2 u=:3 v=:4 w=:5 x=:6     y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=aa :2=ab :3=ac :4=ad :5=ae :6=af  z=:P
+ aa=:1 ab=:2 ac=:3 ad=:4 ae=:5 af=:6 y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=ag :2=ah :3=ai :4=aj :5=ak :6=al  z=:P
+ ag=:1 ah=:2 ai=:3 aj=:4 ak=:5 al=:6 y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=am :2=an :3=ao :4=ap :5=aq :6=ar  z=:P
+ am=:1 an=:2 ao=:3 ap=:4 aq=:5 ar=:6 y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=as :2=at :3=au :4=av :5=aw :6=ax  z=:P
+ as=:1 at=:2 au=:3 av=:4 aw=:5 ax=:6 y=:P%10+(:P>9) goto y*2-(z!=:P)
+:1=ba :2=bb :3=bc :4=bd :5=be :6=bf  z=:P
+ ba=:1 bb=:2 bc=:3 bd=:4 be=:5 bf=:6 y=:P%10+(:P>9) goto y*2-(z!=:P) // version 1 of RAM, should function
+:1=bg :2=bh :3=bi :4=bj :5=bk :6=bl  z=:P
+ bg=:1 bh=:2 bi=:3 bj=:4 bk=:5 bl=:6 y=:P%10+(:P>9) goto y*2-(z!=:P) // may be missing boot phase, however...

@@ -1,0 +1,20 @@
+i=9 c=1 e="" A="[RFs]" B="[AAS]" s+=6*(s==0)
+x=1/((:K<0)*(:P==1)*(:O<1)) :3=n n="AntiRoid" // bg on L2.5...........
+z=2 if:I==i then:O=1 z=:K*40+4 endgoto z // fg?.......................
+:M=n :1=A :2=B :3=e :4=e :5=e :6=e :P-=:P>c goto:P*7-3+:E*:L+:K*40
+:RangeFinderOnState=1-:RangeFinderOnState :E=0 goto4
+:E=0 goto4 // turn AAS on
+
+
+
+goto4
+
+
+
+// TODO: actually put an AAS system in here
+
+
+
+
+
+:O=0 goto2+:K*40 // kill handler
