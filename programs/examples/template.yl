@@ -14,9 +14,7 @@ goto12+:K*40 // BG-cp (10L)
 
 goto2+:K*40 // FG-cp (10L)
 // Foreground checkpoint ^
-
 // in order to prevent your program from potentially being frozen, keep your
 // checkpoints ≤10L apart, as shown here (though, you may move these lines as
 // you see fit)
-
 :X=0 :status=0 // do something else here (optionally) // kill handler
